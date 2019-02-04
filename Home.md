@@ -1,4 +1,4 @@
-[**→ Эта страница на русском**](wiki#Список-лекций)
+[**→ Эта страница на русском**](/viktor-prutyanov/drec-fpga-intro/wiki#Список-лекций)
 
 ## Lectures list
 
