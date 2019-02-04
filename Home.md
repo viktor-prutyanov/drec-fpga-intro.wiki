@@ -1,6 +1,6 @@
-# Introduction to FPGA and Verilog
 
-## Lectures
+
+## Lectures list
 
 | # | Title                                                 | Video         | Slides | Lab | Doc | Problem |
 |:-:| ----------------------------------------------------- |:-------------:|:------:| ---- | ---- | ---- |
@@ -11,3 +11,13 @@
 | 4 | Altera Quartus | Link | PDF | [04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| |
 | 5 | Multiplexer. Decoder. 7-segment indicator | Link | PDF | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
 
+##  Список лекций
+
+| # | Название                                                 | Видео         | Слайды | Лабораторная | Документация | Задачи |
+|:-:| ----------------------------------------------------- |:-------------:|:------:| ---- | ---- | ---- |
+| 0 | Введение                                          | Link          | [PDF](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)   |      |      |      |
+| 1 | Базовые концепции Verilog. Симуляция. Icarus Verilog | Link          | [PDF](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf)   | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog and GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
+| 2 | Комбинационная логика. 8-битный сумматор                      | Link          | [PDF](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/02_adder.pdf)   | [01_adder](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/01_adder) |      ||
+| 3 | Последовательностная логика. D-триггер. Регистры. Счётчик       | Link          | [PDF](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/03_counter.pdf)   | [02_dff](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/02_dff) [03_counter](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/03_counter) |     | Скоро |
+| 4 | Altera Quartus | Link | PDF | [04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| |
+| 5 | Мультиплесор. Декодер. 7-сегментный индикатор | Link | PDF | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
