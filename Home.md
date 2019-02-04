@@ -1,5 +1,4 @@
 
-
 ## Lectures list
 
 | # | Title                                                 | Video         | Slides | Lab | Doc | Problem |
