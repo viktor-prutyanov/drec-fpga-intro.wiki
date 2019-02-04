@@ -1,6 +1,6 @@
 ## Lectures list
 
-| # | Title and slides link | Video | Lab | Doc | Problem |
+| # | Slides | Video | Lab | Doc | Problem |
 |:-:| ----------------------------------------------------- |:-------------:| ------ | ---- | ---- |
 | 0 | [Introduction](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | Link          |      |      |      |
 | 1 | [Basic concepts of Verilog. Simulation. Icarus Verilog](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf) | Link          | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog and GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
@@ -12,7 +12,7 @@
 
 ##  Список лекций
 
-| # | Название                                                 | Видео         | Лаб. | Док. | Задачи |
+| # | Слайды                                                 | Видео         | Лаб. | Док. | Задачи |
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
 | 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | Link          |      |      |      |
 | 1 | [Базовые концепции Verilog. Симуляция. Icarus Verilog](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf) | Link          | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog and GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
