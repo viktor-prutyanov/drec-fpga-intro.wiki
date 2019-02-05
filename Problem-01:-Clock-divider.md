@@ -2,7 +2,7 @@
 
 Выберите какое-нибудь число `X` в интервале [10; 16]. В этом задании мы будем делать делитель частоты на `2^X`.
 
-Перейдите в каталог [``problems/01_clock_div``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/00_clock_div) в вашей локальной копии репозитория.
+Перейдите в каталог [``problems/01_clock_div``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/01_clock_div) в вашей локальной копии репозитория.
 
 ## Задача №1
 
