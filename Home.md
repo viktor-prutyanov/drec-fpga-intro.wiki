@@ -1,3 +1,5 @@
+[1](/viktor-prutyanov/drec-fpga-intro/wiki#_%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9)
+
 ## Lectures list
 
 | # | Slides | Videos | Labs | Docs | Problems |
