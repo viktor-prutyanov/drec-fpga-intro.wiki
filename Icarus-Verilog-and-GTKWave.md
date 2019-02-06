@@ -22,7 +22,7 @@ The most complete official installation guide is [here](http://iverilog.wikia.co
 
 Suppose, we have following Verilog source file `dummy.v`:
 
-```
+```verilog
 module dummy();
 
 wire a = 1;
@@ -87,7 +87,7 @@ or
 
 Предположим, что у нас есть файл с кодом `dummy.v` со следующим содержанием:
 
-```
+```verilog
 module dummy();
 
 wire a = 1;
