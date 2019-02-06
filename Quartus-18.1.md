@@ -50,7 +50,7 @@ After reboot, Quartus can be executed like here:
 ```
 quartus --64bit
 ```
-# Quartus 18.1
+# Quartus 18.1 (Установка)
 
 Руководство по установке Quartus Prime 18.1 Lite Edition. Проверено на Ubuntu 16.04 и Fedora 28.
 
