@@ -1,4 +1,4 @@
-[**→ Эта страница на русском**](Quartus-18.1-installation-tutorial#quartus-181)
+[**→ Эта страница на русском**](Quartus-18.1#quartus-181)
 
 Quartus Prime 18.1 Lite Edition installation tutorial. Tested on Ubuntu 16.04 and Fedora 28.
 
