@@ -1,5 +1,3 @@
-[1](/viktor-prutyanov/drec-fpga-intro/wiki#_%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9)
-
 ## Lectures list
 
 | # | Slides | Videos | Labs | Docs | Problems |
@@ -12,7 +10,7 @@
 | 5 | [Multiplexer. Decoder. 7-segment indicator](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | Link | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
 | 6 | [FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | Link | | | |
 
-## _Список лекций
+## Список лекций
 
 | # | Слайды                                                 | Видео         | Лабы | Док. | Задачи |
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
