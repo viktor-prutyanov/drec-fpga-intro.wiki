@@ -1,6 +1,6 @@
 [**→ Эта страница на русском**](Icarus-Verilog-and-GTKWave#icarus-verilog-%D0%B8-gtkwave)
 
-Icarus Verilog is the most simple Verilog simulation tool.
+Icarus Verilog is the most simple Verilog simulation tool. This page is Icarus Verilog and GTKwave instalation tutorial. It is assumed that you are using one of the Linux distributions. The tutorial was tested on Fedora 28 and Ubuntu 16.04.
 
 ## Installation
 
@@ -65,7 +65,7 @@ or
 
 # Icarus Verilog и GTKWave
 
-Программа Icarus Verilog это самое простое средство для симуляции Verilog-кода.
+Программа Icarus Verilog это самое простое средство для симуляции Verilog-кода. Эта страница является руководством по установке программ Icarus Verilog и GTKwave. Предполагается, что установлен один из дистрибутивов Linux. Данное руководство было проверено на Fedora 28 и Ubuntu 16.04. Если вы только собираетесь поставить Linux для изучения этого курса на физическую или виртуальную машину, и у вас нет своих предпочтений, выбирайте Fedora или Ubuntu. Все остальные руководства будут так же протестированы на них.
 
 ## Установка
 
