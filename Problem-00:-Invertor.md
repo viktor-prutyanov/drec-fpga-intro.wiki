@@ -1,6 +1,6 @@
 ### Подготовка
 
-Установите программы Icarus Verilog и GTKWave. Подробное описание установки смотрите [здесь](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave).
+Установите программы Icarus Verilog и GTKWave. Подробное описание установки смотрите [здесь](../Icarus-Verilog-and-GTKWave#icarus-verilog-%D0%B8-gtkwave).
 
 Если вы еще не склонировали это репозиторий себе на компьютер, сделайте это сейчас:
 
