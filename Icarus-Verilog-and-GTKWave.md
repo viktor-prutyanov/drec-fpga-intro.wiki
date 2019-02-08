@@ -64,6 +64,16 @@ or
   gtkwave dump.vcd
 ```
 
+```
+$ gtkwave dump.vcd
+
+GTKWave Analyzer v3.3.89 (w)1999-2018 BSI
+
+[0] start time.
+[10] end time.
+WM Destroy
+```
+
 # Icarus Verilog и GTKWave
 
 Программа Icarus Verilog это самое простое средство для симуляции Verilog-кода. Эта страница является руководством по установке программ Icarus Verilog и GTKwave.
@@ -130,4 +140,14 @@ endmodule
 
 ```
   gtkwave dump.vcd
+```
+
+```
+$ gtkwave dump.vcd
+
+GTKWave Analyzer v3.3.89 (w)1999-2018 BSI
+
+[0] start time.
+[10] end time.
+WM Destroy
 ```
