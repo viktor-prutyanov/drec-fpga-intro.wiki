@@ -2,7 +2,7 @@
 
 | # | Slides | Videos | Labs | Docs | Problems |
 |:-:| ----------------------------------------------------- |:-------------:| ------ | ---- | ---- |
-| 0 | [Introduction](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | Link          |      |      |      |
+| 0 | [Introduction](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | [YouTube](https://youtu.be/d-Swjqo8WZg)          |      |      |      |
 | 1 | [Basic concepts of Verilog. Simulation. Icarus Verilog](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf) | Link          | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog and GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
 | 2 | [Combinational logic. 8-bit adder](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/02_adder.pdf)                      | Link          | [01_adder](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/01_adder) |      ||
 | 3 | [Sequential logic. Flip-flop. Registers. Counter](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/03_counter.pdf)       | Link          | [02_dff](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/02_dff) [03_counter](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/03_counter) |     | [01_clock_div](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-01:-Clock-divider) |
@@ -14,7 +14,7 @@
 
 | # | Слайды                                                 | Видео         | Лабы | Док. | Задачи |
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
-| 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | Link          |      |      |      |
+| 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf)                                          | [YouTube](https://youtu.be/d-Swjqo8WZg)          |      |      |      |
 | 1 | [Базовые концепции Verilog. Симуляция. Icarus Verilog](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf) | Link          | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog и GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-%D0%B8-gtkwave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
 | 2 | [Комбинационная логика. 8-битный сумматор](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/02_adder.pdf)                      | Link          | [01_adder](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/01_adder) |      ||
 | 3 | [Последовательностная логика. D-триггер. Регистры. Счётчик](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/03_counter.pdf)       | Link          | [02_dff](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/02_dff) [03_counter](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/03_counter) |     | [01_clock_div](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-01:-Clock-divider) |
