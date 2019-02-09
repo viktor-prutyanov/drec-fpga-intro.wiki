@@ -21,3 +21,16 @@
 | 4 | [Прошивка FPGA. Altera Quartus](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/04_quartus.pdf) | YouTube | [04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| |
 | 5 | [Мультиплесор. Декодер. 7-сегментный индикатор](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | YouTube | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
 | 6 | [Устройство FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | YouTube | | | |
+
+## Литература
+
+* Цифровая схемотехника и архитектура компьютера / Харрис Д.М., Харрис С.Л. — 2-е изд.
+* Архитектура компьютера / Таненбаум Э., Остин Т. — 6-е изд.
+* Компьютерная архитектура. Количественный подход / Хеннеси Д., Паттерсон Д. — 5-е изд.
+* Основы цифровой электроники / Ларин А.Л. — 2-е изд.
+* Основы языка проектирования цифровой аппаратуры Verilog / Соловьев В.В.
+
+## Руководства и спецификации
+
+* [Altera Cyclone IV Device Handbook, Volume 1](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf)
+* [RISC-V instructions](https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf)
