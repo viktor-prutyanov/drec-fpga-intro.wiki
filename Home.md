@@ -35,6 +35,6 @@
 
 ## Руководства и спецификации
 
-* [Altera Cyclone IV Device Handbook, Volume 1](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf)
+* [Altera Cyclone IV Device Handbook](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf)
 * [RISC-V instructions](https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf)
 * [Intel Quartus Prime Standard Edition User Guide: Design Recommendations](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qps-design-recommendations.pdf)
