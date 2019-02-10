@@ -9,6 +9,8 @@
 | 4 | [Altera Quartus](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/04_quartus.pdf) | YouTube |[04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| |
 | 5 | [Multiplexer. Decoder. 7-segment indicator](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | YouTube | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
 | 6 | [FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | YouTube | | | |
+| 7 | [RAM. RAM in FPGA. Instruction memory.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | YouTube | | | |
+
 
 ## Список лекций
 
@@ -21,6 +23,7 @@
 | 4 | [Прошивка FPGA. Altera Quartus](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/04_quartus.pdf) | YouTube | [04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| |
 | 5 | [Мультиплесор. Декодер. 7-сегментный индикатор](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | YouTube | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | |
 | 6 | [Устройство FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | YouTube | | | |
+| 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | YouTube | | | |
 
 ## Литература
 
