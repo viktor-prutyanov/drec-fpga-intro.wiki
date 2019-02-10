@@ -149,7 +149,6 @@ GTKWave Analyzer v3.3.89 (w)1999-2018 BSI
 
 [0] start time.
 [10] end time.
-WM Destroy
 ```
 
 Чтобы увидеть сигналы, нужно выбрать их в левой нижней панели и нажать кнопку "Append".
