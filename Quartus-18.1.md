@@ -83,22 +83,8 @@ chmod +x ~/Downloads/QuartusLiteSetup-18.1.0.625-linux.run
 
 Должен запуститься графический установщик. Удостоверьтесь, что опция "Cyclone IV device support" включена. Теперь просто пройдите процесс установки до конца.
 
-Иногда имеет смысл запускать Quartus из терминала.
-
-Создайте файл `quartus.sh` в каталоге `/etc/profile.d` со следующим содержанием (**замените** `{quartus_rootdir}` на ваш корневой каталог Quartus):
-
-```bash
-export PATH=$PATH:{quartus_rootdir}/18.1/quartus/bin
+В каталоге, где установлен Quartus, например, `/home/user/intelFPGA_lite/`, есть подкаталог `18.1/quartus/bin/`.
+В нем есть файл `quartus`. Находясь в этом каталоге, запустить Quartus на 64-битной системе можно так:
 ```
-
-Делегируйте файлу права на исполнение:
-
-```
-sudo chmod +x /etc/profile.d/quartus.sh
-```
-
-После перезагрузки Quartus можно запускать из терминала вот так:
-
-```
-quartus --64bit
-```
+./quartus --64bit
+```  
