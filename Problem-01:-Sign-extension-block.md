@@ -125,4 +125,5 @@ _Вопрос_: Какая уже известная нам схема опис�
 Чтобы GTKWave показывал десятичные числа со знаком, выделите желаемые сигналы в панели "Signals" и в меню выберите нужный формат "Edit -> Data Format -> Signed Decimal".
 
 Итоговый результат должен выглядеть примерно следующим образом:
+
 ![](https://github.com/viktor-prutyanov/drec-fpga-intro/raw/master/images/01_sign_ext.png)
