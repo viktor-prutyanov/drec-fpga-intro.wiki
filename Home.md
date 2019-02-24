@@ -10,8 +10,8 @@
 | 5 | [Мультиплексор. Декодер. 7-сегментный индикатор](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | YouTube | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | 04_hex_display |
 | 6 | [Устройство FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | YouTube | | | 05_hex_counter |
 | 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | YouTube | 06_rom_fetcher | | 06_reg_file |
-| 8 | Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI. |  | || 07_add |
-| 9 | Ассемблер RISC-V |  | ||  |
+| 8 | Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI. |  | || 07_cpu1v0 |
+| 9 | Ассемблер RISC-V |  | || 08_add |
 | 10 | Работа с памятью |  | ||  |
 | 11 | MMIO |  | |  ||
 | 12 | Симуляция RISC-V ISA |  | ||  |
