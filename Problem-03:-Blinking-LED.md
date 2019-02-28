@@ -22,7 +22,7 @@
 
 Откройте файл `03_led_blink.qpf` в Quartus. Например, через меню _File -> Open_ или через терминал:
 ```
-/quartus --64bit 03_led_blink.qpf
+quartus --64bit 03_led_blink.qpf
 ```
  Откроется проект 03_led_blink. Выглядеть это должно примерно так:
 
