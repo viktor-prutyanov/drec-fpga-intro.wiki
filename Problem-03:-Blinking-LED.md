@@ -49,7 +49,7 @@ set_global_assignment -name VERILOG_FILE clk_div.v
 
 С помощью инструмента _Tools -> Netlist Viewers -> RTL Viwer_ посмотрите на получившуюся схему. Выглядит это примерно так:
 
-![](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/master/images/03_rtl_viwer.png)
+![](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/master/images/03_rtl_viewer.png)
 
 ### Задача №6
 
