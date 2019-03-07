@@ -51,3 +51,6 @@ wire [3:0]b = data[i * 4 +: 4];
 _Вопрос_: что изменилось в схеме по сравнению со схемой двоичного отображения 4-битных чисел?
 
 ![](/viktor-prutyanov/drec-fpga-intro/blob/master/images/04_compare_with_bin_display.png)
+
+## Часть 2
+Work in progress
