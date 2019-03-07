@@ -4,7 +4,7 @@
 
 ### Подготовка
 
-Перейдите в каталог [``problems/04_hex_display``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/03_hex_display) в вашей локальной копии репозитория. Возможно придётся синхронизировать изменения из репозитория с помощью команды `git pull`.
+Перейдите в каталог [``problems/04_hex_display``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/04_hex_display) в вашей локальной копии репозитория. Возможно придётся синхронизировать изменения из репозитория с помощью команды `git pull`.
 
 ### Задача №1
 
