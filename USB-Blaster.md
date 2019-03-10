@@ -1,21 +1,21 @@
-Based on [this](https://wiki.archlinux.org/index.php/Altera_Design_Software) instruction.
+Основано на [этом](https://wiki.archlinux.org/index.php/Altera_Design_Software) руководстве.
 
-## Connection
+## Подключение
 
-Connect 10-pin cable to development board and connect USB cable to PC.
+Программатор и отладочную плату соедините 10-пиновым кабелем, а также подключите программатор к ПК через USB.
 
-## Installation
+## Установка
 
-### Linux (Ubuntu 16.04)
+### Linux (Ubuntu 16.04, Fedora 28)
 
-Run the following commands:
+Запустите следующие команды:
 
 ```
-lsubs
-dmesg
+lsusb
+dmesg | tail
 ```
 
-You should seen something like that:
+Вы должны увидеть примерно следующее:
 
 ```
 $ lsusb
@@ -26,7 +26,7 @@ Bus 002 Device 003: ID 09fb:6001 Altera Blaster
 and
 
 ```
-$ dmesg
+$ dmesg | tail
 ...
 [10474.425647] usb 2-2: new full-speed USB device number 3 using uhci_hcd
 [10474.704514] usb 2-2: New USB device found, idVendor=09fb, idProduct=6001
@@ -36,7 +36,9 @@ $ dmesg
 [10474.704520] usb 2-2: SerialNumber: 00000000
 ```
 
-Create file `/etc/udev/rules.d/51-altera-usb-blaster.rules` with the following content:
+Это означает, что USB Blaster обнаружен операционной системой.
+
+От **root'а** создайте файл `/etc/udev/rules.d/51-altera-usb-blaster.rules` со следующим содержимым:
 
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="09fb", ATTR{idProduct}=="6001", MODE="0666"
@@ -46,19 +48,29 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="09fb", ATTR{idProduct}=="6010", MODE="0666"
 SUBSYSTEM=="usb", ATTR{idVendor}=="09fb", ATTR{idProduct}=="6810", MODE="0666"
 ```
 
-Then execute
+Это файл нужен, чтобы обычные поьзователи (не только root), могли пользоваться устройством.
+
+Теперь выполните следующую команду, чтобы менеджер устройств [udev](https://wiki.archlinux.org/index.php/udev_(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)) обнаружил файл с новыми правилами, который мы только что создали.
 
 ```
 sudo udevadm control --reload
 ```
 
-Then run JTAG Server Configuration:
+Теперь в **другом терминале** (например, в новом окне и вкладке терминала) перейдите в каталог с Quartus'ом и запустите JTAG-сервер:
 
 ```
-sudo jtagconfig --debug
+cd ~/intelFPGA_lite/18.1/quartus/bin
+sudo ./jtagd --debug --foregound
 ```
 
-It starts JTAG Server and displays something like that:
+Затем, вернитесь в исходный терминал и там тоже перейдите в каталог с Quartus'ом, и проверьте, что JTAG работает:
+
+```
+cd ~/intelFPGA_lite/18.1/quartus/bin
+sudo ./jtagconfig --debug
+```
+
+Если сделаны правильные настройки на ПК, плата и программатор подключены, то вывод должен быть примерно следующий:
 
 ```
 1) USB-Blaster [1-3]
@@ -71,6 +83,6 @@ It starts JTAG Server and displays something like that:
   JTAG clock speed 6 MHz
 ```
 
-Here USB-Blaster determines FPGA chip family. Note that, EP4CE6 is one of the EP3C(10|5)/EP4CE(10|6).
+Здесь видно, что USB-Blaster пытается определить, к какому семейству относится данная FPGA. Заметьте, что EP4CE6 подходит под EP3C(10|5)/EP4CE(10|6).
 
-Now you can use Quartus Programmer to program your FPGA development board.
+Теперь в Quartus'е можно использовать _Tools > Programmer_ чтобы прошивать FPGA на отладочной плате.
