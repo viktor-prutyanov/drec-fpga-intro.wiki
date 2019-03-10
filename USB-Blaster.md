@@ -23,8 +23,7 @@ $ lsusb
 Bus 002 Device 003: ID 09fb:6001 Altera Blaster
 ...
 ```
-and
-
+и
 ```
 $ dmesg | tail
 ...
