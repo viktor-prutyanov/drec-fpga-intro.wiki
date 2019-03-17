@@ -2,7 +2,7 @@
 
 ### Подготовка
 
-Перейдите в каталог [``problems/05_hex_counter``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/05_hex_counter) в вашей локальной копии репозитория. Возможно, придётся синхронизировать изменения из репозитория с помощью команды `git pull`.
+Перейдите в каталог [``problems/05_hex_counter``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/05_hex_counter) в вашей локальной копии репозитория. Для синхронизации локального репозтория используется команда `git pull`.
 
 ### Задание
 
