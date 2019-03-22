@@ -59,7 +59,7 @@ sudo udevadm control --reload
 
 ```
 cd ~/intelFPGA_lite/18.1/quartus/bin
-sudo ./jtagd --debug --foregound
+sudo ./jtagd --debug --foreground
 ```
 
 В дальнейшем, этот терминал **не закрывайте**.
