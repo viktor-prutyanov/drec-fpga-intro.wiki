@@ -32,3 +32,7 @@ _Замечание:_ о том, какие кодовые паттерны ра
 Edition User Guide: Design Recommendations](www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qps-design-recommendations.pdf)
 
 _Вопрос:_ все ли заявленные для модуля `rom`/`rom_comb` в таблице _Resource Utilization by Entity_ ресурсы присутствуют на схеме _Technology Map (Post-Mapping)_ для всех 3 случаев?
+
+### Задача №4
+
+Запустите на отладочной плате все описанные варианты создания ROM.
