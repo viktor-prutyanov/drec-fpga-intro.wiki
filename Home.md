@@ -13,8 +13,8 @@
 | 8 | [Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/08_riscv.pdf) |  | || 07_cpu_v1 |
 | 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) |  | || 08_add |
 | 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | ||  |
-| 11 | Работа с памятью |  | ||  |
-| 12 | MMIO |  | |  ||
+| 11 | Ввод-вывод. MMIO |  | ||  |
+| 12 | Работа с памятью |  | |  ||
 | 13 | Условные и безусловные переходы. Инструкция BEQ |  | || 12_bne |
 | 14 | Числа Фибоначчи на ассемблере для RV32I |  | |  ||
 | 15 | Функции. Инструкция JALR |  | |  ||
