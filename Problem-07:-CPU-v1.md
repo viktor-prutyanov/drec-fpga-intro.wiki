@@ -64,15 +64,15 @@ module reg_file(
 Проверьте корректность работы процессора в симуляторе Icarus Verilog на тестовой программе `samples/addi.txt`. 
 
 Код этой программы следующий:
-```
-    addi x5,  x0,  11
-    addi x7,  x5,   9
-    nop
-    addi x11, x7,   0
-    addi x7,  x7,  -5
-    nop
-    nop
-    nop
+```s
+addi x5,  x0,  11
+addi x7,  x5,   9
+nop
+addi x11, x7,   0
+addi x7,  x7,  -5
+nop
+nop
+nop
 ```
 
 При запуске `make test` произойдёт автоматическая проверка лога симуляции и эталонного лога. Если после `grep "CPUv1" cpu.log | diff cpu_test.log -` строки никакого вывода нет, значит всё работает правильно.
