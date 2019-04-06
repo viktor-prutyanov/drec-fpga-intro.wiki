@@ -4,6 +4,8 @@
 
 Перейдите в каталог [``problems/07_cpu_v1``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/07_cpu_v1) в вашей локальной копии репозитория. Для синхронизации локального репозтория используется команда `git pull`.
 
+В этом и в следующих заданиях, чтобы узнать подробности работы и поля команды используйте [спецификацию RISC-V ISA](https://content.riscv.org/wp-content/uploads/2017/05/riscv-spec-v2.2.pdf) и [таблицу инструкций RISC-V](https://github.com/rv8-io/rv8/blob/master/doc/pdf/riscv-instructions.pdf).
+
 ## Часть №1 (инструкция ADDI)
 
 ### Задача №1 (АЛУ)
