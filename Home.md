@@ -11,7 +11,7 @@
 | 6 | [Устройство FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | [YouTube](youtu.be/FAAwEfgX8Ac) | | | [05_hex_counter](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-05:-Hex-counter) |
 | 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](youtu.be/lZzZKmzL-Bg) | [06_rom_fetcher](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/06_rom) | |  [06_rom](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-06:-ROM) |
 | 8 | [Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/08_riscv.pdf) |  | || [07_cpu_v1](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
-| 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) |  | | (RISC-V toolchain)[/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain] |  |
+| 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) |  | | [RISC-V toolchain](/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain) |  |
 | 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | ||  |
 | 11 | Ввод-вывод. MMIO |  | ||  |
 | 12 | Работа с памятью |  | |  ||
