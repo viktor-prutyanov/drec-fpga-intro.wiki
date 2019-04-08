@@ -70,7 +70,7 @@ hexdump -v -e '"%08x\n"' addi.bin > addi.txt
 
 Все 4 стадии можно объединить в один `Makefile`:
 
-```
+```Makefile
 RISCV_PREFIX=riscv64-linux-gnu-
 
 AS=$(RISCV_PREFIX)as
