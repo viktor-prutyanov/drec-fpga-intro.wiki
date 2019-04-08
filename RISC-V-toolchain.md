@@ -120,12 +120,9 @@ Disassembly of section .text:
    10058:	00928393          	addi	t2,t0,9
    1005c:	00000013          	nop
    10060:	00038593          	mv	a1,t2
-   10064:	ffb38393          	addi	t2,t2,-5
 
-00010068 <_finish>:
-   10068:	00000013          	nop
-   1006c:	00000013          	nop
-   10070:	00000013          	nop
+00010064 <_finish>:
+   10064:	00000013          	nop
 riscv64-linux-gnu-objcopy -O binary addi.out addi.bin
 hexdump -v -e '"%08x\n"' addi.bin > addi.txt
 ```
