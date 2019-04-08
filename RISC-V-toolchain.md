@@ -103,7 +103,7 @@ clean:
     rm -f *.o *.out *.bin *.txt
 ```
 
-Воспользоваться им можно так:
+Тогда собрать `addi.txt` можно так:
 
 ```
 $ make addi.txt
@@ -127,4 +127,4 @@ riscv64-linux-gnu-objcopy -O binary addi.out addi.bin
 hexdump -v -e '"%08x\n"' addi.bin > addi.txt
 ```
 
-Или просто запустить `make`, чтобы для каждого файла `.s` создать соответствующий `.txt`.
+Или просто запустить `make all`, чтобы для каждого файла `.s` создать соответствующий `.txt`.
