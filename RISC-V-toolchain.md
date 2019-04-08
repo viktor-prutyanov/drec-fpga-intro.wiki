@@ -19,7 +19,7 @@ sudo apt install gcc-riscv64-linux-gnu
 В репозиториях Ubuntu 16.04 нет нужных пакетов, поэтому есть 2 варианта:
 
 * Собрать все программы из исходных кодов
-* Скачать [архив](https://drive.google.com/file/d/1pKzpHJKgfDM0sx-EaFzVW0mgGtUfrXej) с уже собранными программами и разархивировать его в каталог `/usr/local/bin` такой командой:
+* Скачать [архив](https://drive.google.com/file/d/1pKzpHJKgfDM0sx-EaFzVW0mgGtUfrXej) с уже собранными программами и разархивировать его содержимое в каталог `/usr/local/bin` такой командой:
 
 ```
 sudo unzip binutils-riscv64-linux-gnu.zip -d /
