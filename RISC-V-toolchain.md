@@ -18,7 +18,7 @@ sudo apt install gcc-riscv64-linux-gnu
 
 В репозиториях Ubuntu 16.04 нет нужных пакетов, поэтому есть 2 варианта:
 
-* Собрать все программы из исходных кодов
+* Собрать все программы из исходных кодов с [репозитория](https://github.com/riscv/riscv-binutils-gdb)
 * Скачать [архив](https://drive.google.com/file/d/1mbyvaxdAALFbk968NLMdOF4KuCKuWp5k) с уже собранными программами и разархивировать его содержимое в каталог `/usr/local/bin` такой командой:
 
 ```
@@ -48,7 +48,7 @@ _finish:
 
 1. Создать объектный файл `addi.o`.
 ```
-riscv64-linux-gnu-as -march=rv32i -mabi=ilp32 -с addi.s -o addi.o
+riscv64-linux-gnu-as -march=rv32i -mabi=ilp32 -c addi.s -o addi.o
 ```
 
 2. Создать исполняемый ELF-файл `addi.out`.
@@ -59,7 +59,7 @@ riscv64-linux-gnu-ld -melf32lriscv addi.o -o addi.out
 
 3. Скопировать секцию кода в файл `addi.bin`.
 ```
-riscv64-linux-gnu-objcopy -O binary addi.elf addi.bin
+riscv64-linux-gnu-objcopy -O binary addi.out addi.bin
 ```
 
 4. Превратить двоичный код в его текстовое представление `addi.txt`.
