@@ -31,7 +31,7 @@ _Замечание:_ хотя код в задаче №1 и задаче №2 
 Замените модуль `rom` на `rom_comb`, скомпилируйте проект с **выключенной** опцией "Allow Any ROM Size For Recognition" и снова выясните статистику потребления различных ресурсов FPGA.
 
 _Замечание:_ о том, какие кодовые паттерны рассматриваются Quartus'ом как потенциально возможные для замены на ROM или RAM, можно в документе [Intel Quartus Prime Standard
-Edition User Guide: Design Recommendations](www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qps-design-recommendations.pdf).
+Edition User Guide: Design Recommendations](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug-qps-design-recommendations.pdf).
 
 _Вопрос:_ все ли заявленные для модуля `rom`/`rom_comb` в таблице _Resource Utilization by Entity_ ресурсы присутствуют на схеме _Technology Map (Post-Mapping)_ для всех 3 случаев?
 
