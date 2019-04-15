@@ -1,5 +1,3 @@
-# CPU
-
 ### Подготовка
 
 Перейдите в каталог [``problems/07_cpu_v1``](/viktor-prutyanov/drec-fpga-intro/tree/master/problems/07_cpu_v1) в вашей локальной копии репозитория. Для синхронизации локального репозтория используется команда `git pull`.
