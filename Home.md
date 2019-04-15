@@ -12,7 +12,7 @@
 | 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](youtu.be/lZzZKmzL-Bg) | [06_rom_fetcher](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/06_rom) | |  [06_rom](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-06:-ROM) |
 | 8 | [Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/08_riscv.pdf) | [YouTube](youtu.be/rUdHUaAKwkw) | || [07_cpu_v1 (часть 1)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
 | 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) | [YouTube](youtu.be/CqFPXrU6g-s) | | [RISC-V toolchain](/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain) | [07_cpu_v1 (часть 2)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
-| 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | ||  |
+| 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
 | 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) |  | ||  |
 | 12 | Работа с памятью |  | |  ||
 | 13 | Условные и безусловные переходы. Инструкция BEQ |  | || 12_bne |
