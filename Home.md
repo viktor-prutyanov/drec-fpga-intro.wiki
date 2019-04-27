@@ -14,8 +14,8 @@
 | 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) | [YouTube](youtu.be/CqFPXrU6g-s) | | [RISC-V toolchain](/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain) | [07_cpu_v1 (часть 2)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
 | 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
 | 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) |  | || [08_cpu_v2](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-08:-CPU-v2) |
-| 12 | Условные и безусловные переходы |  | || 09_cpu_v3 |
-| 13 | ФАПЧ |  | ||  |
+| 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) |  | || 09_cpu_v3 |
+| 13 | [ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) |  | ||  |
 | 14 | Работа с памятью |  | |  ||
 | 15 | UART |  | ||  |
 
