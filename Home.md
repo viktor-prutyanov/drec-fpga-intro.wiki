@@ -15,7 +15,7 @@
 | 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) | [YouTube](youtu.be/5q1npls7cZ8) | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
 | 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) | [YouTube](youtu.be/vH9TGAYJfqA) | || [08_cpu_v2](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-08:-CPU-v2) |
 | 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) | [YouTube](youtu.be/--K2pK_xymw) | || [09_cpu_v3](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-09:-CPU-v3) |
-| 13 | [ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || [10_pll](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-10:PLL) |
+| 13 | [ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || [10_pll](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-10:-PLL) |
 |  | Работа с памятью |  | |  ||
 |  | UART |  | ||  |
 
