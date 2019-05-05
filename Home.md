@@ -12,12 +12,12 @@
 | 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](youtu.be/lZzZKmzL-Bg) | [06_rom_fetcher](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/06_rom) | |  [06_rom](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-06:-ROM) |
 | 8 | [Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/08_riscv.pdf) | [YouTube](youtu.be/rUdHUaAKwkw) | || [07_cpu_v1 (часть 1)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
 | 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) | [YouTube](youtu.be/CqFPXrU6g-s) | | [RISC-V toolchain](/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain) | [07_cpu_v1 (часть 2)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
-| 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) |  | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
-| 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) |  | || [08_cpu_v2](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-08:-CPU-v2) |
-| 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) |  | || [09_cpu_v3](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-09:-CPU-v3) |
-| 13 | [ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) |  | || 10_pll |
-| 14 | Работа с памятью |  | |  ||
-| 15 | UART |  | ||  |
+| 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) | [YouTube](youtu.be/5q1npls7cZ8) | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
+| 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) | [YouTube](youtu.be/vH9TGAYJfqA) | || [08_cpu_v2](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-08:-CPU-v2) |
+| 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) | [YouTube](youtu.be/--K2pK_xymw) | || [09_cpu_v3](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-09:-CPU-v3) |
+| 13 | [ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || 10_pll |
+|  | Работа с памятью |  | |  ||
+|  | UART |  | ||  |
 
 ## Литература
 
