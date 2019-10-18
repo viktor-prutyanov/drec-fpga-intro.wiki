@@ -9,7 +9,7 @@
 | 4 | [Прошивка FPGA. Altera Quartus](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/04_quartus.pdf) | [YouTube](youtu.be/Pnvrmp70YeQ) | [04_devboard](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/04_devboard) | [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) <br>    [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster)| [03_led_blink](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-03:-Blinking-LED) |
 | 5 | [Мультиплексор. Декодер. 7-сегментный индикатор](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/05_mux_decoder_7seg.pdf) | [YouTube](youtu.be/aLgDQIL-e2Y) | [05_bin_display](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/05_bin_display) | | [04_hex_display](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-04:-Hex-display) |
 | 6 | [Устройство FPGA Altera Cyclone IV](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/06_fpga_cyclone_iv.pdf) | [YouTube](youtu.be/FAAwEfgX8Ac) | | | [05_hex_counter](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-05:-Hex-counter) |
-| 7 | [RAM. RAM в FPGA. Память команд.](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](youtu.be/lZzZKmzL-Bg) | [06_rom_fetcher](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/06_rom) | |  [06_rom](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-06:-ROM) |
+| 7 | [RAM. RAM в FPGA. Память команд](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](youtu.be/lZzZKmzL-Bg) | [06_rom_fetcher](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/06_rom) | |  [06_rom](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-06:-ROM) |
 | 8 | [Архитектура и микроархитектура. RISC-V ISA. Однотактный RISC-V. Инструкция ADDI](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/08_riscv.pdf) | [YouTube](youtu.be/rUdHUaAKwkw) | || [07_cpu_v1 (часть 1)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
 | 9 | [Ассемблер RISC-V](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/09_asm.pdf) | [YouTube](youtu.be/CqFPXrU6g-s) | | [RISC-V toolchain](/viktor-prutyanov/drec-fpga-intro/wiki/RISC-V-toolchain) | [07_cpu_v1 (часть 2)](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-07:-CPU-v1) |
 | 10 | [Симуляция RISC-V ISA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/10_iss.pdf) | [YouTube](youtu.be/5q1npls7cZ8) | | [Whisper](/viktor-prutyanov/drec-fpga-intro/wiki/Whisper) |  |
@@ -18,6 +18,7 @@
 | 13 | [Блок ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || [10_pll](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-10:-PLL) |
 | 14 | [Интерфейс UART](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/14_uart.pdf) | | [07_uart](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/07_uart) ||  |
 | 15 | [Интерфейс VGA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/15_vga.pdf) | | [08_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/08_vga) <br> [09_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/09_vga) ||  |
+| 16 | RAM. Память данных | |  ||  |
 
 ## Литература
 
