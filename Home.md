@@ -16,7 +16,7 @@
 | 11 | [Ввод-вывод. MMIO](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/11_mmio.pdf) | [YouTube](youtu.be/vH9TGAYJfqA) | || [08_cpu_v2](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-08:-CPU-v2) |
 | 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) | [YouTube](youtu.be/--K2pK_xymw) | || [09_cpu_v3](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-09:-CPU-v3) |
 | 13 | [Блок ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || [10_pll](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-10:-PLL) |
-| 14 | [Интерфейс UART](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/14_uart.pdf) | | [07_uart](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/07_uart) ||  |
+| 14 | [Интерфейс UART](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/14_uart.pdf) | | [07_uart](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/07_uart) || [11_uart_mmio](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-11:-UART-MMIO) |
 | 15 | [Интерфейс VGA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/15_vga.pdf) | | [08_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/08_vga) <br> [09_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/09_vga) ||  |
 | 16 | [RAM. Память данных. Стек](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/16_ram.pdf) | |  ||  |
 | 17 |  LFSR | |  ||  |
