@@ -20,8 +20,8 @@
 | 15 | [Интерфейс VGA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/15_vga.pdf) | | [08_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/08_vga) <br> [09_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/09_vga) ||  |
 | 16 | [RAM. Память данных. Стек](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/16_ram.pdf) | |  ||  |
 | 17 |  LFSR | |  ||  |
-| 18 |  | |  ||  |
-| 19 |  | |  ||  |
+| 18 |  Dual-port RAM | |  ||  |
+| 19 |  SignalTap | |  ||  |
 
 ## Литература
 
