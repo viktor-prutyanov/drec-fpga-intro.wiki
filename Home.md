@@ -17,11 +17,11 @@
 | 12 | [Условные и безусловные переходы](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/12_branch.pdf) | [YouTube](youtu.be/--K2pK_xymw) | || [09_cpu_v3](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-09:-CPU-v3) |
 | 13 | [Блок ФАПЧ](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/13_pll.pdf) | [YouTube](youtu.be/Ep9Wrd0Kokw) | || [10_pll](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-10:-PLL) |
 | 14 | [Интерфейс UART](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/14_uart.pdf) | | [07_uart](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/07_uart) || [11_uart_mmio](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-11:-UART-MMIO) |
-| 15 | [Интерфейс VGA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/15_vga.pdf) | | [08_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/08_vga) <br> [09_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/09_vga) ||  |
-| 16 | [RAM. Память данных. Стек](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/16_ram.pdf) | |  ||  |
+| 15 | [Интерфейс VGA](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/15_vga.pdf) | | [08_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/08_vga) <br> [09_vga](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/09_vga) || 12_vga_text |
+| 16 | [RAM. Память данных. Стек](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/16_ram.pdf) | |  || 13_cpu_v4 |
 | 17 | [Случайные числа. LFSR](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/17_lfsr.pdf) | | [10_lfsr](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/10_lfsr) ||  |
 | 18 | [SignalTap](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/18_signaltap.pdf) | |  ||  |
-| 19 | [Dual-port RAM](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/19_dual_port_ram.pdf) | |  ||  |
+| 19 | [Dual-port RAM](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/19_dual_port_ram.pdf) | |  || 14_cpu_vga |
 
 ## Литература
 
