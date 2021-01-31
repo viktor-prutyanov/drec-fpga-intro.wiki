@@ -3,7 +3,7 @@
 | # | Слайды                                                 | Видео         | Лабы | Док. | Задания |
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
 | 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf) | [YouTube](https://youtu.be/d-Swjqo8WZg)  |      |      |      |
-| 1 | [Введение в цифровую электронику](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/01_2021_digital%20circuits.pdf) |   [YouTube]()       |  |  | [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf) |
+| 1 | [Введение в цифровую электронику](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/01_2021_digital%20circuits.pdf) |          |  |  | [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf) |
 
 ## Список лекций
 
