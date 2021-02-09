@@ -4,6 +4,9 @@
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
 | 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf) | [YouTube](https://youtu.be/d-Swjqo8WZg)  |      |      |      |
 | 1 | [Введение в цифровую электронику](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/01_2021_digital%20circuits.pdf) |          |  |  | [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf) |
+| 2 | [Этапы разработки ИС. Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/02_2021_verilog.pdf) |          |  | [Icarus Verilog и GTKWave](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/docs/VerilogLessons.pdf) | [Свои триггеры]() |
+
+
 
 ## Список лекций
 
