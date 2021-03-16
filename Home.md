@@ -7,6 +7,10 @@
 | 2 | [Этапы разработки ИС. Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/02_2021_verilog.pdf) |          |  | [Icarus Verilog и GTKWave](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/docs/VerilogLessons.pdf) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
 | 3 | [Знакомство с ПЛИС]() |  [YouTube-1](https://youtu.be/Pnvrmp70YeQ) [YouTube-2](https://youtu.be/aLgDQIL-e2Y) [YouTube-3](https://youtu.be/FAAwEfgX8Ac)       |  |  [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
 | 4 | | [Видео](https://drive.google.com/file/d/1fVkzXTCeS9HRLQhQJMc32oWrF23_tRek/view)  |  |  | [Индикатор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/04_7seg/4.pdf) |
+| 5 | | [Видео](https://drive.google.com/file/d/1CCkmsG_oIaEhui4lgsCBLyNVOAQBTWSl/view?usp=sharing)  |  |[Статья](https://pdf4pro.com/view/clock-domain-crossing-cdc-design-amp-verification-2b742.html)  | |
+
+
+
 
 
 ## Список лекций
