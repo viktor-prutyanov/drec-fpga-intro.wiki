@@ -10,6 +10,7 @@
 | 5 | | [Видео](https://drive.google.com/file/d/1CCkmsG_oIaEhui4lgsCBLyNVOAQBTWSl/view?usp=sharing)  |  [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf)  | |
 | 6 | [RAM. RAM в FPGA. Память команд](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](https://youtu.be/lZzZKmzL-Bg) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |  [Код Грея и память](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/05_06_sreg/05_06.pdf) |
 | 7 |  |  | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
+| 8 |  |  | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
 
 
 
