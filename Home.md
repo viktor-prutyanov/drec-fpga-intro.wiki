@@ -12,7 +12,8 @@
 | 7 | Введение в архитектуру микропроцессора |  | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
 | 8 | Интерфейсы | [Youtube1](https://www.youtube.com/watch?v=CvxE-t5eLTM) [Youtube2](https://www.youtube.com/watch?v=KkWlH7y6JVU) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
 | 9 | LFSR и PLL| [Youtube1](https://www.youtube.com/watch?v=iPsgg5AfEWw) [Youtube2](https://www.youtube.com/watch?v=Ep9Wrd0Kokw) |  | |   |
-
+| 10 | Constraints |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | | [Компилятор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/2021_last/2021_last.pdf)   |
+| 11 | |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | |   |
 
 ## Список лекций
 
