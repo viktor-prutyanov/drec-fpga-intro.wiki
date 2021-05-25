@@ -1,20 +1,3 @@
-## Список лекций 2021
-
-| # | Слайды                                                 | Видео         | Лабы | Док. | Задания |
-|:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
-| 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf) | [YouTube](https://youtu.be/d-Swjqo8WZg)  |      |      |      |
-| 1 | [Введение в цифровую электронику](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/01_2021_digital%20circuits.pdf) |          |  |  | [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf) |
-| 2 | [Этапы разработки ИС. Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/02_2021_verilog.pdf) |          |  | [Icarus Verilog и GTKWave](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/docs/VerilogLessons.pdf) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
-| 3 | [Знакомство с ПЛИС]() |  [YouTube-1](https://youtu.be/Pnvrmp70YeQ) [YouTube-2](https://youtu.be/aLgDQIL-e2Y) [YouTube-3](https://youtu.be/FAAwEfgX8Ac)       |  |  [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
-| 4 | | [Видео](https://drive.google.com/file/d/1fVkzXTCeS9HRLQhQJMc32oWrF23_tRek/view)  | |  | [Индикатор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/04_7seg/4.pdf) |
-| 5 | | [Видео](https://drive.google.com/file/d/1CCkmsG_oIaEhui4lgsCBLyNVOAQBTWSl/view?usp=sharing)  |  [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf)  | |
-| 6 | [RAM. RAM в FPGA. Память команд](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](https://youtu.be/lZzZKmzL-Bg) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |  [Код Грея и память](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/05_06_sreg/05_06.pdf) |
-| 7 | Введение в архитектуру микропроцессора |  | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
-| 8 | Интерфейсы | [Youtube1](https://www.youtube.com/watch?v=CvxE-t5eLTM) [Youtube2](https://www.youtube.com/watch?v=KkWlH7y6JVU) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
-| 9 | LFSR и PLL| [Youtube1](https://www.youtube.com/watch?v=iPsgg5AfEWw) [Youtube2](https://www.youtube.com/watch?v=Ep9Wrd0Kokw) |  | |   |
-| 10 | Constraints |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | | [Компилятор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/2021_last/2021_last.pdf)   |
-| 11 | |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | |   |
-
 ## Список лекций
 
 | # | Слайды                                                 | Видео         | Лабы | Док. | Задания |
@@ -39,6 +22,24 @@
 | 17 | [Случайные числа. LFSR](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/17_lfsr.pdf) | [YouTube](https://youtu.be/iPsgg5AfEWw) | [10_lfsr](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/10_lfsr) ||  |
 | 18 | [SignalTap](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/18_signaltap.pdf) | [YouTube](https://youtu.be/OD4IokGZceU) |  ||  |
 | 19 | [Dual-port RAM](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/19_dual_port_ram.pdf) | [YouTube](https://youtu.be/v2mxU85xfEw) |  || 14_cpu_vga |
+
+## Список лекций 2021
+
+| # | Слайды                                                 | Видео         | Лабы | Док. | Задания |
+|:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
+| 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf) | [YouTube](https://youtu.be/d-Swjqo8WZg)  |      |      |      |
+| 1 | [Введение в цифровую электронику](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/01_2021_digital%20circuits.pdf) |          |  |  | [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf) |
+| 2 | [Этапы разработки ИС. Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/slides/02_2021_verilog.pdf) |          |  | [Icarus Verilog и GTKWave](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Verilog](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/docs/VerilogLessons.pdf) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
+| 3 | [Знакомство с ПЛИС]() |  [YouTube-1](https://youtu.be/Pnvrmp70YeQ) [YouTube-2](https://youtu.be/aLgDQIL-e2Y) [YouTube-3](https://youtu.be/FAAwEfgX8Ac)       |  |  [Quartus 18.1](/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [USB-Blaster](/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf) |
+| 4 | Первый проект | [Видео](https://drive.google.com/file/d/1fVkzXTCeS9HRLQhQJMc32oWrF23_tRek/view)  | |  | [Индикатор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/04_7seg/4.pdf) |
+| 5 | Clock domain crossing | [Видео](https://drive.google.com/file/d/1CCkmsG_oIaEhui4lgsCBLyNVOAQBTWSl/view?usp=sharing)  |  [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf)  | |
+| 6 | [RAM. RAM в FPGA. Память команд](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/07_ram_rom.pdf) | [YouTube](https://youtu.be/lZzZKmzL-Bg) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |  [Код Грея и память](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/05_06_sreg/05_06.pdf) |
+| 7 | Введение в архитектуру микропроцессора |  | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
+| 8 | Интерфейсы | [Youtube1](https://www.youtube.com/watch?v=CvxE-t5eLTM) [Youtube2](https://www.youtube.com/watch?v=KkWlH7y6JVU) | [Лаба 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf) | |   |
+| 9 | LFSR и PLL| [Youtube1](https://www.youtube.com/watch?v=iPsgg5AfEWw) [Youtube2](https://www.youtube.com/watch?v=Ep9Wrd0Kokw) |  | |   |
+| 10 | Constraints |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | | [Компилятор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/2021_last/2021_last.pdf)   |
+| 11 | Подведение результатов |  | [Лаба 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf) | |   |
+
 
 ## Литература
 
