@@ -6,7 +6,7 @@ Whisper это симулятор архитектуры набора коман
 Скачать готовый исполняемый файл для Linux (x86_64) [отсюда](https://github.com/viktor-prutyanov/swerv-ISS/releases/download/v0.1/whisper) и разрешить его исполнение командой `chmod +x whisper`.
 
 ### Сложный способ
-Склонировать [официальный репозиторий](https://github.com/westerndigitalcorporation/swerv-ISS) и собрать по инструкции из исходных кодов.
+Склонировать [официальный репозиторий](https://github.com/chipsalliance/VeeR-ISS) и собрать по инструкции из исходных кодов.
 
 ## Запуск
 Предположим, в файле `test_sw.s` имеется следующая программа на ассемблере RISC-V:
