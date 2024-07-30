@@ -23,16 +23,6 @@
 | 18 | [SignalTap](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/18_signaltap.pdf) | [YouTube](https://youtu.be/OD4IokGZceU) |  ||  |
 | 19 | [Dual-port RAM](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/19_dual_port_ram.pdf) | [YouTube](https://youtu.be/v2mxU85xfEw) |  || 14_cpu_vga |
 
-## Альтернативные задания и лабораторные (2021)
-
-* [Критические пути](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_2021_critical_path/1.pdf)
-* [Триггеры](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/01_03_2021_verilog/23.pdf)
-* [Индикатор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/04_7seg/4.pdf)
-* [Код Грея и память](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/05_06_sreg/05_06.pdf)
-* [Компилятор](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/problems/2021_last/2021_last.pdf)
-* [Лабораторная 1](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab1/lab1.pdf)
-* [Лабораторная 2](https://github.com/viktor-prutyanov/drec-fpga-intro/blob/2021/labs/lab2/lab2.pdf)
-
 ## Литература
 
 * Цифровая схемотехника и архитектура компьютера / Харрис Д.М., Харрис С.Л. — 2-е изд.
