@@ -1,13 +1,13 @@
 ## Установка
 
-### Fedora 27, 28, 29
+### Fedora
 
 ```
 sudo yum install binutils-riscv64-linux-gnu
 sudo yum install gcc-riscv64-linux-gnu
 ```
 
-### Ubuntu 18.04, 18.10
+### Ubuntu
 
 ```
 sudo apt install binutils-riscv64-linux-gnu
