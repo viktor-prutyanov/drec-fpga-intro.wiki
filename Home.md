@@ -2,7 +2,7 @@
 
 ## Список лекций
 
-| # | Слайды                                                 | Видео         | Лабораторная | Туториал | Задания |
+| # | Слайды                                                 | Видео         | Лабораторные | Руководства | Задания |
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- | ---- |
 | 0 | [Введение](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/00_introduction.pdf) | [YouTube](https://youtu.be/d-Swjqo8WZg)  |      |      |      |
 | 1 | [Модули Verilog. Симуляция. Icarus Verilog](/viktor-prutyanov/drec-fpga-intro/blob/master/slides/01_simulation.pdf) |   [YouTube](https://youtu.be/xA7rl2a4vmI)       | [00_test](/viktor-prutyanov/drec-fpga-intro/tree/master/labs/00_test) | [Icarus Verilog и GTKWave](/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-%D0%B8-gtkwave) | [00_invertor](/viktor-prutyanov/drec-fpga-intro/wiki/Problem-00:-Invertor) |
